@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Eifty Academic Portfolio</title>
+  <link href="https://fonts.googleapis.com/css?family=Roboto:400,700&display=swap" rel="stylesheet"/>
+  <style>
+    body {
+      font-family: 'Roboto', sans-serif;
+      background: #f7fafc;
+      color: #22223b;
+      margin: 0;
+      padding: 0;
+    }
+    .container { max-width: 800px; margin: 2rem auto; padding: 2rem; background: white; border-radius: 18px; box-shadow: 0 4px 32px #ccd6f644;}
+    .profile-pic { width: 110px; border-radius: 50%; box-shadow: 0 2px 12px #22223b30;}
+    h1 { font-size: 2.2rem; margin: 0.5em 0 0.1em;}
+    .title {color:#2196F3; font-weight:bold;}
+    .links a { margin: 0 6px; color: #2196F3; text-decoration: none; }
+    .links a:hover {text-decoration:underline;}
+    .section { margin-top: 2.2em;}
+    .section h2 { font-size: 1.2rem; color: #22223bcc; border-left: 4px solid #2196F3; padding-left: 8px;}
+    ul { padding-left: 1.2em; }
+    .badge { display: inline-block; background: #e0f7fa; color: #0277bd; border-radius: 10px; padding: 3px 10px; margin: 2px 2px;}
+    .pub-title { font-weight: bold; }
+    .footer { margin-top: 2em; text-align: center; font-size: 0.9em; color: #aaa;}
+    @media (max-width: 600px) {
+      .container {padding:1rem;}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div style="text-align:center">
+      <img src="https://randomuser.me/api/portraits/men/43.jpg" alt="Profile" class="profile-pic"/>
+      <h1>Eifty</h1>
+      <div class="title">Graduate Student | GIS & Remote Sensing</div>
+      <div class="links">
+        <a href="mailto:yourmail@email.com">Email</a> |
+        <a href="https://github.com/your-github" target="_blank">GitHub</a> |
+        <a href="https://linkedin.com/in/your-linkedin" target="_blank">LinkedIn</a> |
+        <a href="cv.pdf" target="_blank">Download CV</a>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>About</h2>
+      <p>
+        Graduate student and researcher specializing in GIS, remote sensing, and environmental analysis. Passionate about spatial data science for climate, land use, and sustainability. Seeking research collaboration and PhD opportunities.
+      </p>
+    </div>
+
+    <div class="section">
+      <h2>Education</h2>
+      <ul>
+        <li><strong>M.Sc. in Geography & Environment</strong>, University of Dhaka (2025)</li>
+        <li><strong>B.Sc. in Geography & Environment</strong>, University of Dhaka (2023)</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2>Skills</h2>
+      <span class="badge">GIS (ArcGIS, QGIS, GEE)</span>
+      <span class="badge">Remote Sensing</span>
+      <span class="badge">Python</span>
+      <span class="badge">Data Visualization</span>
+      <span class="badge">Research Writing</span>
+    </div>
+
+    <div class="section">
+      <h2>Research & Projects</h2>
+      <ul>
+        <li>
+          <b>Coastal Carbon Sequestration in Bangladesh</b> (2024)<br/>
+          SOC & blue carbon storage trends using satellite imagery and field data.
+        </li>
+        <li>
+          <b>Rainfall Data Reconstruction</b> (2023)<br/>
+          Imputation of 35-station rainfall using ML, trend analysis, and climate proxies.
+        </li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2>Publications</h2>
+      <ul>
+        <li>
+          <span class="pub-title">Blue Carbon Sequestration in Bangladesh Coastal Wetlands</span><br/>
+          Environmental Research Letters, 2024 (under review)
+        </li>
+        <li>
+          <span class="pub-title">Trends in Monsoonal Rainfall Timing</span><br/>
+          Hydrology & Earth System Sciences, 2023
+        </li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2>Contact</h2>
+      <b>Email:</b> yourmail@email.com <br/>
+      <b>LinkedIn:</b> <a href="https://linkedin.com/in/your-linkedin" target="_blank">your-linkedin</a>
+    </div>
+    <div class="footer">
+      &copy; 2025 Eifty | Academic Portfolio | Powered by GitHub Pages
+    </div>
+  </div>
+</body>
+</html>
